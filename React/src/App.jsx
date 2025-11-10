@@ -1,4 +1,5 @@
 import { useState } from "react";
+import Navbar from "./assets/Navbar";
 import "./App.css";
 
 function App() {
